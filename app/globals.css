@@ -1,0 +1,15 @@
+/* Tailwind directives - minimal to avoid conflicts */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles - original CSS files are loaded via <link> tags in layout.tsx */
+/* This file is for any additional custom styles if needed */
+
+/* Ensure Tailwind utilities work alongside Bootstrap */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
